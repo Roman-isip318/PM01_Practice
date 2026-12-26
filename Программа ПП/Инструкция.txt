@@ -1,0 +1,14 @@
+Производственная практика
+Тема: Система подачи заявок на ремонт оборудования
+Организация: ООО «Сухоложское Литье»
+
+Состав:
+- index.php — главная страница и логика заявок
+- style.css — оформление
+- foundry_db.sql — структура и данные базы MySQL
+
+Запуск:
+1. Скопировать папку foundry в C:\xampp\htdocs\
+2. Запустить Apache и MySQL в XAMPP
+3. Открыть http://localhost/phpmyadmin и импортировать foundry_db.sql (база foundry_db)
+4. Открыть в браузере http://localhost/foundry/
